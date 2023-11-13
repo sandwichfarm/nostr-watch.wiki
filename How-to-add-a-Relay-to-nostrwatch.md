@@ -9,4 +9,4 @@ You will also need to make sure you have a relay on your NIP-2 or NIP-65 list th
 
 Adding a relay to you relay list can be done in most nostr clients. Most clients utilize the modern `NIP-65` solution, but some have not upgraded and still use `NIP-02`. 
 
-Within 30 minutes of your relay being added to the relay list and published to a known, your relay will be propagated throughout the stack and reflected on nostr.watch. 
+Within 30 minutes of your relay being added to the relay list and published to a known and accessible relay, your relay will be propagated throughout the stack and reflected on nostr.watch. 
